@@ -59,12 +59,6 @@ Designed and developed a relational database for a banking loan management syste
 
 ## 📷 Database Preview
 
-### Database Schema
-
-![Database Schema](Images/schema_bank_loan_database.png)
-
----
-
 ### Entity Relationship (ER) Diagram
 
 ![ER Diagram](Images/ER-Diagram.png)
