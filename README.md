@@ -77,7 +77,6 @@ Designed and developed a relational database for a banking loan management syste
 │   └── bank_loan_database.sql
 │
 └── Images
-    ├── schema_bank_loan_database.png
     └── ER-Diagram.png
 ```
 
